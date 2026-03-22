@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Customers",
+    "columns": [
+      { "name": "customer_id", "type": "INT", "primaryKey": true },
+      { "name": "first_name", "type": "VARCHAR(50)" },
+      { "name": "last_name", "type": "VARCHAR(50)" },
+      { "name": "email", "type": "VARCHAR(100)" },
+      { "name": "created_at", "type": "TIMESTAMP" }
+    ]
+  },
+  {
+    "name": "Transactions",
+    "columns": [
+      { "name": "transaction_id", "type": "INT", "primaryKey": true },
+      { "name": "customer_id", "type": "INT", "foreignKey": "Customers.customer_id" },
+      { "name": "amount", "type": "DECIMAL(15,2)" },
+      { "name": "transaction_date", "type": "TIMESTAMP" },
+      { "name": "type", "type": "VARCHAR(20)" }
+    ]
+  },
+  {
+    "name": "Loan_Accounts",
+    "columns": [
+      { "name": "loan_id", "type": "INT", "primaryKey": true },
+      { "name": "customer_id", "type": "INT", "foreignKey": "Customers.customer_id" },
+      { "name": "loan_amount", "type": "DECIMAL(15,2)" },
+      { "name": "interest_rate", "type": "DECIMAL(5,2)" },
+      { "name": "start_date", "type": "DATE" }
+    ]
+  }
+]

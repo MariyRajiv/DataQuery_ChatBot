@@ -1,0 +1,5 @@
+{
+  "name": "Data Query Co-Pilot",
+  "description": "A specialized IDE-like chatbot for SQL and DAX query optimization, debugging, and explanation.",
+  "requestFramePermissions": ["microphone"]
+}
