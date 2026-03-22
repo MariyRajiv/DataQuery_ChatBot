@@ -26,7 +26,7 @@ export default defineConfig(({ mode }) => {
         output: {
           // Manual chunking: split vendor (react, react-dom, etc.) from app code
           manualChunks: {
-            vendor: ['react', 'react-dom', 'react-router-dom'], // add other common libs here
+            vendor: ['react', 'react-dom'], // add other common libs here
           },
         },
       },
